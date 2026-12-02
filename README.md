@@ -56,15 +56,21 @@ In practice, a small residual voltage is observed at the null position due to ca
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
 
 ### A. Positive displacement of core
-<img width="478" height="822" alt="WhatsApp Image 2026-12-02 at 8 49 28 PM" src="https://github.com/user-attachments/assets/ec100c48-0be8-4e9d-9139-1b6b38ddd283" />
-<img width="478" height="822" alt="WhatsApp Image 2026-12-02 at 8 49 28 PM" src="https://github.com/user-attachments/assets/1eb1c0ea-f6ae-43bd-82aa-7681e33ce8bd" />
+
+
+<img width="478" height="822" alt="WhatsApp Image 2026-12-02 at 8 49 28 PM" src="https://github.com/user-attachments/assets/cbd33dd5-fc07-4289-9bb1-08bdf4c2e402" />
+
+
+<img width="1087" height="750" alt="WhatsApp Image 2026-12-02 at 8 49 51 PM" src="https://github.com/user-attachments/assets/cead5592-055d-4cf6-be0c-b4e58b409e24" />
 
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
-<img width="496" height="850" alt="WhatsApp Image 2026-12-02 at 8 50 14 PM" src="https://github.com/user-attachments/assets/f593f33e-3360-4683-822e-271e140d4a54" />
-<img width="1077" height="737" alt="WhatsApp Image 2026-12-02 at 8 50 37 PM" src="https://github.com/user-attachments/assets/7db4cbc4-21af-4838-b32c-419cba40fac6" />
+
+<img width="496" height="850" alt="WhatsApp Image 2026-12-02 at 8 50 14 PM" src="https://github.com/user-attachments/assets/f8863522-b227-4d48-8140-c01000031439" />
+
+<img width="1077" height="737" alt="WhatsApp Image 2026-12-02 at 8 50 37 PM" src="https://github.com/user-attachments/assets/fe956a47-51f7-43e2-bd5c-5a624f9d6d39" />
 
 
 **Figure 3:** Virtual Lab – negative displacement of core
